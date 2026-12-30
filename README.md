@@ -50,7 +50,7 @@ Custom packages are available — message me with your project details for a tai
 
 ## ⭐ Why Work With Me?
 
-- International clients, clear English communication
+- Clients across different time zones, clear English communication
 - Fast turnaround without sacrificing quality
 - Revisions until you are happy with the result
 - Edits designed for retention, watch time, and conversions
